@@ -76,7 +76,7 @@ Since then, there hasn't been many days without lines and lines of code, always 
 ### 📫 Let's connect
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/jo%C3%A3o-mario-cardoso-094231108/" target="_blank">
+  <a href="https://www.linkedin.com/in/cardosojoaomario/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="mailto:joao.desenvolvimentoweb@gmail.com">
